@@ -15,7 +15,6 @@ return {
                     "bash",
                     "c",
                     "cpp",
-                    "python",
                     "javascript",
                     "typescript",
                     "html",
